@@ -2713,57 +2713,6 @@
         "unsupplied": 0
       }
     },
-    "2026.11.20.0000.0001": {
-      "prev": "2026.08.19.0000.0001",
-      "size": 16341373,
-      "header": null,
-      "sources": {
-        "cdn": {
-          "url": "http://patch-dl.ffxiv.com/game/ex5/6cfeab11/D2026.11.20.0000.0001.patch",
-          "status": "alive",
-          "checked": "2026-12-01T09:59:09Z"
-        }
-      },
-      "discovered": {
-        "at": "2026-12-01T09:59:09Z",
-        "method": "cdn_sweep"
-      },
-      "verified": null
-    },
-    "2026.11.24.0000.0000": {
-      "prev": "2026.11.20.0000.0001",
-      "size": 8878120,
-      "header": null,
-      "sources": {
-        "cdn": {
-          "url": "http://patch-dl.ffxiv.com/game/ex5/6cfeab11/D2026.11.24.0000.0000.patch",
-          "status": "alive",
-          "checked": "2026-12-01T09:59:09Z"
-        }
-      },
-      "discovered": {
-        "at": "2026-12-01T09:59:09Z",
-        "method": "cdn_sweep"
-      },
-      "verified": null
-    },
-    "2026.11.25.0000.0000": {
-      "prev": "2026.11.24.0000.0000",
-      "size": 6072992,
-      "header": null,
-      "sources": {
-        "cdn": {
-          "url": "http://patch-dl.ffxiv.com/game/ex5/6cfeab11/D2026.11.25.0000.0000.patch",
-          "status": "alive",
-          "checked": "2026-12-01T09:59:09Z"
-        }
-      },
-      "discovered": {
-        "at": "2026-12-01T09:59:09Z",
-        "method": "cdn_sweep"
-      },
-      "verified": null
-    },
     "2026.08.28.0000.0001": {
       "prev": "2026.08.19.0000.0001",
       "size": 14811045,
@@ -2974,6 +2923,57 @@
       },
       "discovered": {
         "at": "2026-11-13T19:26:46Z",
+        "method": "cdn_sweep"
+      },
+      "verified": null
+    },
+    "2026.11.20.0000.0001": {
+      "prev": "2026.08.19.0000.0001",
+      "size": 16341373,
+      "header": null,
+      "sources": {
+        "cdn": {
+          "url": "http://patch-dl.ffxiv.com/game/ex5/6cfeab11/D2026.11.20.0000.0001.patch",
+          "status": "alive",
+          "checked": "2026-12-01T09:59:09Z"
+        }
+      },
+      "discovered": {
+        "at": "2026-12-01T09:59:09Z",
+        "method": "cdn_sweep"
+      },
+      "verified": null
+    },
+    "2026.11.24.0000.0000": {
+      "prev": "2026.11.20.0000.0001",
+      "size": 8878120,
+      "header": null,
+      "sources": {
+        "cdn": {
+          "url": "http://patch-dl.ffxiv.com/game/ex5/6cfeab11/D2026.11.24.0000.0000.patch",
+          "status": "alive",
+          "checked": "2026-12-01T09:59:09Z"
+        }
+      },
+      "discovered": {
+        "at": "2026-12-01T09:59:09Z",
+        "method": "cdn_sweep"
+      },
+      "verified": null
+    },
+    "2026.11.25.0000.0000": {
+      "prev": "2026.11.24.0000.0000",
+      "size": 6072992,
+      "header": null,
+      "sources": {
+        "cdn": {
+          "url": "http://patch-dl.ffxiv.com/game/ex5/6cfeab11/D2026.11.25.0000.0000.patch",
+          "status": "alive",
+          "checked": "2026-12-01T09:59:09Z"
+        }
+      },
+      "discovered": {
+        "at": "2026-12-01T09:59:09Z",
         "method": "cdn_sweep"
       },
       "verified": null

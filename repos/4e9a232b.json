@@ -10349,23 +10349,6 @@
         "unsupplied": 0
       }
     },
-    "2025.12.09.0000.0001": {
-      "prev": "2025.11.27.0000.0000",
-      "size": 121956948,
-      "header": null,
-      "sources": {
-        "cdn": {
-          "url": "http://patch-dl.ffxiv.com/game/4e9a232b/D2025.12.09.0000.0001.patch",
-          "status": "alive",
-          "checked": "2026-12-01T09:59:09Z"
-        }
-      },
-      "discovered": {
-        "at": "2026-12-01T09:59:09Z",
-        "method": "version_check"
-      },
-      "verified": null
-    },
     "2025.12.03.0000.0001": {
       "prev": "2025.11.27.0000.0000",
       "size": 66394735,
@@ -10485,6 +10468,23 @@
         "method": "chain_coverage",
         "unsupplied": 0
       }
+    },
+    "2025.12.09.0000.0001": {
+      "prev": "2025.11.27.0000.0000",
+      "size": 121956948,
+      "header": null,
+      "sources": {
+        "cdn": {
+          "url": "http://patch-dl.ffxiv.com/game/4e9a232b/D2025.12.09.0000.0001.patch",
+          "status": "alive",
+          "checked": "2026-12-01T09:59:09Z"
+        }
+      },
+      "discovered": {
+        "at": "2026-12-01T09:59:09Z",
+        "method": "version_check"
+      },
+      "verified": null
     },
     "2025.12.18.0000.0000": {
       "prev": "2025.12.09.0000.0001",
@@ -11947,23 +11947,6 @@
       },
       "verified": null
     },
-    "2026.11.02.0000.0001": {
-      "prev": "2026.10.27.0000.0000",
-      "size": 43072754,
-      "header": null,
-      "sources": {
-        "cdn": {
-          "url": "http://patch-dl.ffxiv.com/game/4e9a232b/D2026.11.02.0000.0001.patch",
-          "status": "alive",
-          "checked": "2026-12-01T09:59:09Z"
-        }
-      },
-      "discovered": {
-        "at": "2026-12-01T09:59:09Z",
-        "method": "version_check"
-      },
-      "verified": null
-    },
     "2026.10.29.0000.0000": {
       "prev": "2026.10.27.0000.0000",
       "size": 42787734,
@@ -11994,6 +11977,23 @@
       },
       "discovered": {
         "at": "2026-11-13T19:26:46Z",
+        "method": "version_check"
+      },
+      "verified": null
+    },
+    "2026.11.02.0000.0001": {
+      "prev": "2026.10.27.0000.0000",
+      "size": 43072754,
+      "header": null,
+      "sources": {
+        "cdn": {
+          "url": "http://patch-dl.ffxiv.com/game/4e9a232b/D2026.11.02.0000.0001.patch",
+          "status": "alive",
+          "checked": "2026-12-01T09:59:09Z"
+        }
+      },
+      "discovered": {
+        "at": "2026-12-01T09:59:09Z",
         "method": "version_check"
       },
       "verified": null
