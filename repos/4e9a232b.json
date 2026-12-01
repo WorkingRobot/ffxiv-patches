@@ -10429,8 +10429,8 @@
       "sources": {
         "cdn": {
           "url": "http://patch-dl.ffxiv.com/game/4e9a232b/D2025.12.08.0000.0001.patch",
-          "status": "alive",
-          "checked": "2026-09-09T21:14:33Z"
+          "status": "dead",
+          "checked": "2026-12-01T22:55:56Z"
         }
       },
       "discovered": {
