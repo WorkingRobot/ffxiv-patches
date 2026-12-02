@@ -7912,6 +7912,28 @@
       },
       "verified": null
     },
+    "2026.01.20.0000.0001": {
+      "prev": "2026.01.20.0000.0000",
+      "size": 37117119,
+      "header": {
+        "version": 3,
+        "patch_type": "HIST",
+        "add_commands": 0,
+        "file_commands": 0
+      },
+      "sources": {
+        "cdn": {
+          "url": "http://ff.autopatch.sdo.com/ff/game/c38effbc/D2026.01.20.0000.0001.patch",
+          "status": "alive",
+          "checked": "2026-12-02T19:48:50Z"
+        }
+      },
+      "discovered": {
+        "at": "2026-12-02T19:48:50Z",
+        "method": "cdn_sweep"
+      },
+      "verified": null
+    },
     "2026.01.21.0000.0000": {
       "prev": "2026.01.20.0000.0000",
       "size": 19977574,
@@ -7975,6 +7997,28 @@
       "discovered": {
         "at": "2026-09-09T21:16:42Z",
         "method": "thaliak_seed"
+      },
+      "verified": null
+    },
+    "2026.02.06.0000.0001": {
+      "prev": "2026.02.06.0000.0000",
+      "size": 336083052,
+      "header": {
+        "version": 3,
+        "patch_type": "HIST",
+        "add_commands": 0,
+        "file_commands": 0
+      },
+      "sources": {
+        "cdn": {
+          "url": "http://ff.autopatch.sdo.com/ff/game/c38effbc/D2026.02.06.0000.0001.patch",
+          "status": "alive",
+          "checked": "2026-12-02T19:48:50Z"
+        }
+      },
+      "discovered": {
+        "at": "2026-12-02T19:48:50Z",
+        "method": "cdn_sweep"
       },
       "verified": null
     },
@@ -8107,6 +8151,28 @@
       "discovered": {
         "at": "2026-09-09T21:16:42Z",
         "method": "thaliak_seed"
+      },
+      "verified": null
+    },
+    "2026.03.05.0000.0001": {
+      "prev": "2026.03.05.0000.0000",
+      "size": 45027530,
+      "header": {
+        "version": 3,
+        "patch_type": "HIST",
+        "add_commands": 0,
+        "file_commands": 0
+      },
+      "sources": {
+        "cdn": {
+          "url": "http://ff.autopatch.sdo.com/ff/game/c38effbc/D2026.03.05.0000.0001.patch",
+          "status": "alive",
+          "checked": "2026-12-02T19:48:50Z"
+        }
+      },
+      "discovered": {
+        "at": "2026-12-02T19:48:50Z",
+        "method": "cdn_sweep"
       },
       "verified": null
     },

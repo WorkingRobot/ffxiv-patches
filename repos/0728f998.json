@@ -3305,6 +3305,28 @@
       },
       "verified": null
     },
+    "2026.08.31.0000.0001": {
+      "prev": "2026.08.31.0000.0000",
+      "size": 38642506,
+      "header": {
+        "version": 3,
+        "patch_type": "HIST",
+        "add_commands": 0,
+        "file_commands": 0
+      },
+      "sources": {
+        "cdn": {
+          "url": "http://ff.autopatch.sdo.com/ff/game/ex4/0728f998/D2026.08.31.0000.0001.patch",
+          "status": "alive",
+          "checked": "2026-12-02T20:08:37Z"
+        }
+      },
+      "discovered": {
+        "at": "2026-12-02T20:08:37Z",
+        "method": "cdn_sweep"
+      },
+      "verified": null
+    },
     "2026.09.01.0000.0000": {
       "prev": "2026.08.31.0000.0000",
       "size": 7153840,
