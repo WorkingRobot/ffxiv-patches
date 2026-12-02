@@ -1,0 +1,64 @@
+name: Sweep china
+
+# ffxivpatch01.ff14.sdo.com stopped accepting connections on 2026-12-01, so poll cannot
+# see china at all. The patch files are still served, and their names are predictable, so
+# the CDN sweep finds new versions without a version check. Thaliak is no help here: it
+# polls the same host and its china record stopped on the same day.
+on:
+  schedule:
+    - cron: "25 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      from:
+        description: First date to probe. Empty starts shortly before the newest indexed version.
+        default: ""
+      parts:
+        default: "2"
+
+concurrency:
+  group: write
+  cancel-in-progress: false
+
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v7
+      - uses: robinraju/release-downloader@v1
+        with:
+          repository: WorkingRobot/ffxiv-downloader
+          latest: true
+          fileName: xiv-dl-linux-x64
+      - run: chmod +x xiv-dl-linux-x64 && mv xiv-dl-linux-x64 xiv-dl
+
+      # Probing from the newest version already indexed keeps the window small while we are
+      # current and widens it on its own if a run is missed. The oldest of the six repositories
+      # sets the start, so one window covers all of them.
+      - id: window
+        env:
+          REQUESTED: ${{ inputs.from }}
+        run: |
+          from=${REQUESTED:-$(python3 -c '
+          import datetime, glob, json
+          stamps = [json.load(open(p))["latest"].lstrip("DH")[:10].replace(".", "-")
+                    for p in glob.glob("repos/*.json")
+                    if "release_chs" in json.load(open(p))["name"]]
+          print((datetime.date.fromisoformat(min(stamps)) - datetime.timedelta(days=2)).isoformat())
+          ')}
+          echo "from=$from" >> "$GITHUB_OUTPUT"
+          echo "to=$(date -u +%F)" >> "$GITHUB_OUTPUT"
+          echo "sweeping $from .. $(date -u +%F)"
+
+      - run: |
+          for slug in c38effbc 77420d17 ee4b5cad 994c6c3b 0728f998 702fc90e; do
+            ./xiv-dl --verbose discover -s "$slug=china" --path . \
+              --from '${{ steps.window.outputs.from }}' --to '${{ steps.window.outputs.to }}' \
+              --parts '${{ inputs.parts || 2 }}' --parallelism 8
+          done
+
+      - run: ./xiv-dl index check -p .
+      - run: rm -f xiv-dl && ./.github/push.sh "sweep china"
+        shell: bash
