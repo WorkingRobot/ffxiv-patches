@@ -9126,6 +9126,28 @@
       },
       "verified": null
     },
+    "2026.11.02.0000.0001": {
+      "prev": "2026.11.02.0000.0000",
+      "size": 35710506,
+      "header": {
+        "version": 3,
+        "patch_type": "HIST",
+        "add_commands": 0,
+        "file_commands": 0
+      },
+      "sources": {
+        "cdn": {
+          "url": "http://ff.autopatch.sdo.com/ff/game/c38effbc/D2026.11.02.0000.0001.patch",
+          "status": "alive",
+          "checked": "2026-12-04T01:22:15Z"
+        }
+      },
+      "discovered": {
+        "at": "2026-12-04T01:22:15Z",
+        "method": "cdn_sweep"
+      },
+      "verified": null
+    },
     "2026.11.03.0000.0000": {
       "prev": "2026.11.02.0000.0000",
       "size": 20488321,
