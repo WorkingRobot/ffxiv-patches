@@ -4177,8 +4177,8 @@
       "sources": {
         "cdn": {
           "url": "http://patch-dl.ffxiv.com/game/ex4/1bf99b87/D2026.10.29.0000.0001.patch",
-          "status": "alive",
-          "checked": "2026-11-13T19:26:46Z"
+          "status": "dead",
+          "checked": "2026-12-04T05:25:13Z"
         }
       },
       "discovered": {
@@ -4194,8 +4194,8 @@
       "sources": {
         "cdn": {
           "url": "http://patch-dl.ffxiv.com/game/ex4/1bf99b87/D2026.11.02.0000.0000.patch",
-          "status": "alive",
-          "checked": "2026-11-13T19:26:46Z"
+          "status": "dead",
+          "checked": "2026-12-04T05:25:13Z"
         }
       },
       "discovered": {
@@ -4211,8 +4211,8 @@
       "sources": {
         "cdn": {
           "url": "http://patch-dl.ffxiv.com/game/ex4/1bf99b87/D2026.11.03.0000.0000.patch",
-          "status": "alive",
-          "checked": "2026-11-13T19:26:46Z"
+          "status": "dead",
+          "checked": "2026-12-04T05:25:13Z"
         }
       },
       "discovered": {
