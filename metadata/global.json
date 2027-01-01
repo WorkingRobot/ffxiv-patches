@@ -3055,6 +3055,81 @@
         "ex4": "2026.09.01.0000.0000",
         "ex5": "2026.09.01.0000.0000"
       }
+    },
+    "2026.09.15.0000.0000": {
+      "version": "7.56x1",
+      "tagline": null,
+      "released": null,
+      "lodestone": "https://na.finalfantasyxiv.com/lodestone/news/detail/5ee2651f2037d9ec77026880e8be5361dbc3575a",
+      "patch_notes": null,
+      "repositories": {
+        "game": "2026.09.15.0000.0000",
+        "ex1": "2026.08.20.0000.0000",
+        "ex2": "2026.07.06.0000.0000",
+        "ex3": "2026.09.15.0000.0000",
+        "ex4": "2026.09.15.0000.0000",
+        "ex5": "2026.09.15.0000.0000"
+      }
+    },
+    "2026.10.06.0000.0000": {
+      "version": "7.57",
+      "tagline": null,
+      "released": "2026-10-13T06:15:00Z",
+      "lodestone": "https://na.finalfantasyxiv.com/lodestone/news/detail/28d2e04d4b8b5c298286f2de748a1af69d7ce971",
+      "patch_notes": "https://na.finalfantasyxiv.com/lodestone/topics/detail/6f063f4b9a856812a296954827b771da1426b4fb",
+      "repositories": {
+        "game": "2026.10.06.0000.0000",
+        "ex1": "2026.08.20.0000.0000",
+        "ex2": "2026.07.06.0000.0000",
+        "ex3": "2026.10.06.0000.0000",
+        "ex4": "2026.10.06.0000.0000",
+        "ex5": "2026.10.06.0000.0000"
+      }
+    },
+    "2026.10.16.0000.0000": {
+      "version": "7.57x1",
+      "tagline": null,
+      "released": null,
+      "lodestone": "https://na.finalfantasyxiv.com/lodestone/news/detail/303bb0ba6de283bd88772bd93b3db36a74053a4d",
+      "patch_notes": null,
+      "repositories": {
+        "game": "2026.10.16.0000.0000",
+        "ex1": "2026.08.20.0000.0000",
+        "ex2": "2026.07.06.0000.0000",
+        "ex3": "2026.10.16.0000.0000",
+        "ex4": "2026.10.16.0000.0000",
+        "ex5": "2026.10.16.0000.0000"
+      }
+    },
+    "2026.11.03.0000.0000": {
+      "version": "7.58",
+      "tagline": null,
+      "released": "2026-11-09T10:30:00Z",
+      "lodestone": "https://na.finalfantasyxiv.com/lodestone/news/detail/18ea9b5e8dba3105d89aa629aa6d09684e001706",
+      "patch_notes": "https://na.finalfantasyxiv.com/lodestone/topics/detail/27a249e737d7b041332c7018949035b03d62c081",
+      "repositories": {
+        "game": "2026.11.03.0000.0000",
+        "ex1": "2026.10.29.0000.0000",
+        "ex2": "2026.10.29.0000.0000",
+        "ex3": "2026.11.03.0000.0000",
+        "ex4": "2026.11.03.0000.0000",
+        "ex5": "2026.11.03.0000.0000"
+      }
+    },
+    "2026.11.25.0000.0000": {
+      "version": "7.58x1",
+      "tagline": null,
+      "released": null,
+      "lodestone": "https://na.finalfantasyxiv.com/lodestone/news/detail/37232703311af5890f1101cf4f7e83637681d211",
+      "patch_notes": null,
+      "repositories": {
+        "game": "2026.11.25.0000.0000",
+        "ex1": "2026.10.29.0000.0000",
+        "ex2": "2026.10.29.0000.0000",
+        "ex3": "2026.11.25.0000.0000",
+        "ex4": "2026.11.25.0000.0000",
+        "ex5": "2026.11.25.0000.0000"
+      }
     }
   }
 }

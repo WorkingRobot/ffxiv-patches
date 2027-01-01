@@ -51,6 +51,9 @@ jobs:
           path: ${{ runner.temp }}/sid
           key: sid-${{ github.run_id }}
 
+      - continue-on-error: true
+        run: python3 .github/metadata.py --path .
+
       - run: ./xiv-dl index check -p .
 
       # The exe comes through ffxiv-lut's CLUT, which lands a while after a patch; until then
